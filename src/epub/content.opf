@@ -50,7 +50,7 @@
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008110652</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A civil servant is reduced to primitive living after a war destroys modern civilization.</dc:abstract>
+		<meta property="schema:abstract">A civil servant is reduced to primitive living after a war destroys modern civilization.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Theodore Savage&lt;/i&gt; opens with the title character, an office worker enjoying a comfortable life, anticipating his wedding. There are rumors of impending war; the people are excited, sure of their cause. When the war finally begins, Savage is called away to manage food distribution. But disaster soon follows as total war is unleashed on the country. As he adapts to a hard new life of man against man, fighting for ever-more-scarce resources, Savage wonders if he’ll ever return to his old life again.&lt;/p&gt;
 			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/cicely-hamilton"&gt;Cicely Hamilton&lt;/a&gt; wrote &lt;i&gt;Theodore Savage&lt;/i&gt; shortly after the First World War, mindful of the terrifying destruction wrought with its poison gas and mechanized weaponry. She asserts that mankind is destined to become a slave to the things it creates, and advancement of knowledge will be its downfall.&lt;/p&gt;
